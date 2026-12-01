@@ -4,7 +4,7 @@ Computational Intelligence · Politecnico di Torino · Giovanni Pantano
 
 ## 🎥 Video presentation
 
-**[Watch the video on Google Drive](https://drive.google.com/PASTE-YOUR-LINK-HERE)**
+**[Watch the video on Google Drive](https://drive.google.com/file/d/1L5PbWMpfrGEx-3cxJUaKHXupKozeLToI/view?usp=sharing)**
 
 The video presents the solution and how it differs from lab 5.
 
